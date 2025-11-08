@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://socialmediadl.example.com/sitemap.xml
+
+# Performance optimization - crawl delay
+Crawl-delay: 10
+
+# Host directive
+Host: https://socialmediadl.example.com

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download videos from TikTok, Instagram, YouTube, Facebook and more social media platforms without watermarks. Fast, free, and 100% working.">
+    <meta name="keywords" content="tiktok downloader, instagram reels downloader, youtube downloader, facebook video downloader, social media video downloader, watermark remover">
+    <meta name="cloudflare-verification" content="your-cloudflare-verification-code-here">
+    <title>SocialMediaDL - Download Videos from TikTok, Instagram, YouTube & More</title>
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="SocialMediaDL - Download Videos from All Social Media Platforms">
+    <meta property="og:description" content="Download videos from TikTok, Instagram, YouTube, Facebook and more without watermarks. Fast, free, and 100% working.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://socialmediadl.example.com">
+    <meta property="og:image" content="images/socialmediadl-preview.jpg">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SocialMediaDL - Download Videos from All Social Media Platforms">
+    <meta name="twitter:description" content="Download videos from TikTok, Instagram, YouTube, Facebook and more without watermarks. Fast, free, and 100% working.">
+    <meta name="twitter:image" content="images/socialmediadl-preview.jpg">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.socialmediadl.example.com;">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://socialmediadl.example.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles/main.css" as="style">
+    <link rel="preload" href="scripts/main.js" as="script">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    
+    <!-- JSON-LD structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "SocialMediaDL",
+      "url": "https://socialmediadl.example.com",
+      "description": "Download videos from TikTok, Instagram, YouTube, Facebook and more social media platforms without watermarks.",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "your-cloudflare-token-here"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+    
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="#home" class="logo-link"><i class="fas fa-download"></i> SocialMediaDL</a></h1>
+                <p>Download videos from all social media platforms</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#supported-platforms">Platforms</a></li>
+                    <li><a href="#how-to-use">How to Use</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Download Videos from All Social Media Platforms</h1>
+                <p>Paste any social media video link and download it without watermarks in high quality. Fast, free, and 100% working!</p>
+                
+                <div class="download-form">
+                    <input type="url" id="video-url" placeholder="Paste video URL here (TikTok, Instagram, YouTube, Facebook, etc.)" required>
+                    <!-- reCAPTCHA widget -->
+                    <div class="g-recaptcha" data-sitekey="your-recaptcha-site-key-here" data-callback="onRecaptchaSuccess"></div>
+                    <button id="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+                
+                <div class="supported-platforms">
+                    <h3>Supported Platforms:</h3>
+                    <div class="platform-icons">
+                        <span title="TikTok"><i class="fab fa-tiktok"></i></span>
+                        <span title="Instagram"><i class="fab fa-instagram"></i></span>
+                        <span title="YouTube"><i class="fab fa-youtube"></i></span>
+                        <span title="Facebook"><i class="fab fa-facebook"></i></span>
+                        <span title="Twitter"><i class="fab fa-twitter"></i></span>
+                        <span title="Pinterest"><i class="fab fa-pinterest"></i></span>
+                        <span title="Likee"><i class="fas fa-heart"></i></span>
+                        <span title="Triller"><i class="fas fa-music"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose SocialMediaDL?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-bolt feature-icon"></i>
+                    <h3>Lightning Fast</h3>
+                    <p>Our optimized servers deliver downloads at maximum speed with minimal waiting time.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt feature-icon"></i>
+                    <h3>Mobile Friendly</h3>
+                    <p>Fully responsive design works perfectly on all devices - phones, tablets, and desktops.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-water feature-icon"></i>
+                    <h3>No Watermark</h3>
+                    <p>Download clean videos without any watermarks or logos for professional use.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-hd feature-icon"></i>
+                    <h3>High Quality</h3>
+                    <p>Preserve original video quality up to 4K resolution when available.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-lock feature-icon"></i>
+                    <h3>Secure & Safe</h3>
+                    <p>We never store your videos or personal information. Privacy is our priority.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-globe feature-icon"></i>
+                    <h3>All Platforms</h3>
+                    <p>Support for TikTok, Instagram, YouTube, Facebook, Twitter, and more platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supported Platforms Section -->
+    <section id="supported-platforms" class="platforms-section">
+        <div class="container">
+            <h2 class="section-title">Supported Social Media Platforms</h2>
+            <div class="platforms-grid">
+                <div class="platform-card">
+                    <i class="fab fa-tiktok platform-icon"></i>
+                    <h3>TikTok</h3>
+                    <p>Download TikTok videos without watermark in HD quality</p>
+                </div>
+                
+                <div class="platform-card">
+                    <i class="fab fa-instagram platform-icon"></i>
+                    <h3>Instagram</h3>
+                    <p>Download Reels, Stories, and IGTV videos</p>
+                </div>
+                
+                <div class="platform-card">
+                    <i class="fab fa-youtube platform-icon"></i>
+                    <h3>YouTube</h3>
+                    <p>Download YouTube videos and Shorts in multiple formats</p>
+                </div>
+                
+                <div class="platform-card">
+                    <i class="fab fa-facebook platform-icon"></i>
+                    <h3>Facebook</h3>
+                    <p>Download Facebook videos in high quality</p>
+                </div>
+                
+                <div class="platform-card">
+                    <i class="fab fa-twitter platform-icon"></i>
+                    <h3>Twitter</h3>
+                    <p>Download Twitter videos and GIFs</p>
+                </div>
+                
+                <div class="platform-card">
+                    <i class="fab fa-pinterest platform-icon"></i>
+                    <h3>Pinterest</h3>
+                    <p>Download Pinterest videos and save them locally</p>
+                </div>
+                
+                <div class="platform-card">
+                    <i class="fas fa-heart platform-icon"></i>
+                    <h3>Likee</h3>
+                    <p>Download Likee videos without watermark</p>
+                </div>
+                
+                <div class="platform-card">
+                    <i class="fas fa-music platform-icon"></i>
+                    <h3>Triller</h3>
+                    <p>Download Triller videos in original quality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Use Section -->
+    <section id="how-to-use" class="howto-section">
+        <div class="container">
+            <h2 class="section-title">How to Download Videos</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Copy Video URL</h3>
+                        <p>Open the social media app and find the video you want to download. Tap the share button and copy the link.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Paste URL</h3>
+                        <p>Paste the copied link into the input field at the top of this page.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Click Download</h3>
+                        <p>Click the download button and wait for our system to process your request.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Save Video</h3>
+                        <p>Once processing is complete, download the video to your device without watermark.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is this service really free?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, SocialMediaDL is completely free to use. We may show non-intrusive ads to support our service, but there are no hidden fees or premium requirements.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do I need to install any software or app?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No installation is required. SocialMediaDL works directly in your browser on any device - whether you're using a smartphone, tablet, or computer.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is it safe to use SocialMediaDL?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We don't store your videos or personal information. Our service is secure and respects your privacy. We only facilitate the download process.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What video quality can I download?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We provide the highest available quality for each video. Depending on the source, you can download videos in resolutions up to 4K when available.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Are there any download limits?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, there are no daily or monthly download limits. You can download as many videos as you want, whenever you want.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Which platforms are supported?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We support TikTok, Instagram (Reels, Stories), YouTube (Videos, Shorts), Facebook, Twitter, Pinterest, Likee, Triller, and more platforms are being added regularly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SocialMediaDL</h3>
+                    <p>Your one-stop solution for downloading videos from all social media platforms without watermarks.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#supported-platforms">Platforms</a></li>
+                        <li><a href="#how-to-use">How to Use</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                        <li><a href="#">DMCA</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@socialmediadl.example.com</li>
+                        <li><i class="fas fa-bug"></i> Report Issues</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 SocialMediaDL. All rights reserved. This site does not host any videos on its servers. All videos are downloaded directly from their respective sources.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/downloader.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
